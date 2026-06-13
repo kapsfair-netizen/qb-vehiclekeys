@@ -1,36 +1,24 @@
-# elite-npc-lockpick
+# qb-vehiclekeys
+Vehicle Keys System For QB-Core
 
-السيارات المدنية/NPC تكون أبوابها مفتوحة، لكن المحرك لا يعمل عند الجلوس في مقعد السائق إلا باستخدام lockpick.
+# Vehicle Key NUI Preview
+[[Preview Here]](https://www.youtube.com/watch?v=7E9TXR3lXPI)
 
-## التركيب
 
-ضع الفولدر داخل resources ثم أضف في server.cfg:
+# License
 
-```cfg
-ensure elite-npc-lockpick
-```
+    QBCore Framework
+    Copyright (C) 2021 Joshua Eger
 
-يفضل بعد:
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
 
-```cfg
-ensure qb-core
-ensure qb-inventory
-ensure qb-vehiclekeys
-```
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
 
-## الإعداد
-
-من `config.lua`:
-
-```lua
-Config.LockpickItem = 'lockpick'
-Config.SuccessChance = 65
-Config.RemoveOnFail = true
-Config.RemoveOnSuccess = false
-```
-
-## ملاحظات
-
-- السكربت يفحص جدول `player_vehicles` حتى لا يطبق النظام على سيارات اللاعبين المملوكة.
-- لو اللاعب دخل سيارة NPC، المحرك يطفي ويمنع القيادة.
-- اللاعب يستخدم item `lockpick` من الانفنتوري لتشغيل المحرك.
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <https://www.gnu.org/licenses/>

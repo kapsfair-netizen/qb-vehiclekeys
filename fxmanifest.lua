@@ -1,24 +1,25 @@
 fx_version 'cerulean'
 game 'gta5'
-
-name 'elite-vehicle-repair'
-description 'Repair vehicles using qb-target eye + repairkit'
-author 'Arena.ai Agent Mode'
-version '1.0.0'
+lua54 'yes'
+author 'Kakarot'
+description 'Manages vehicle doors and keys for players to lock/unlock them'
+version '1.5.0'
 
 shared_scripts {
-    'config.lua'
+    '@qb-core/shared/locale.lua',
+    'locales/en.lua',
+    'locales/*.lua',
+    'config.lua',
 }
 
-client_scripts {
-    'client.lua'
-}
+client_script 'client.lua'
+server_script 'server.lua'
 
-server_scripts {
-    'server.lua'
-}
+ui_page 'NUI/index.html'
 
-dependencies {
-    'qb-core',
-    'qb-target'
+files {
+    'NUI/index.html',
+    'NUI/style.css',
+    'NUI/script.js',
+    'NUI/images/*',
 }
